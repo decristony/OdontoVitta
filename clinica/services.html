@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>OdontoVitta - Tratamentos e Especialidades</title>
+    <script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body class="bg-white text-slate-900 min-h-screen w-full selection:bg-teal-100 selection:text-teal-900 relative overflow-x-hidden antialiased">
+
+    <!-- Nav -->
+    <nav class="fixed top-0 left-0 right-0 z-[100] bg-white/90 backdrop-blur-md border-b border-slate-200 px-6 h-14 flex items-center justify-between">
+        <div class="font-bold text-slate-900 tracking-tight flex items-center gap-2">
+            <span class="iconify text-teal-600 w-6 h-6" data-icon="solar:heart-pulse-bold"></span>
+            ODONTO <span class="text-slate-400 font-normal">VITTA</span>
+        </div>
+        <div class="hidden md:flex gap-6 text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <a href="index.html" class="hover:text-teal-600 transition-colors">Home</a>
+            <a href="about.html" class="hover:text-teal-600 transition-colors">Sobre</a>
+            <a href="services.html" class="text-teal-600">Serviços</a>
+            <a href="contact.html" class="hover:text-teal-600 transition-colors">Contato</a>
+        </div>
+        <button class="btn-primary-small hidden sm:flex">Agendar Agora</button>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="pt-32 pb-20 bg-white relative">
+        <div class="max-w-[1600px] mx-auto px-6 lg:px-[6%] relative z-10 text-center lg:text-left">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <div class="max-w-2xl">
+                    <span class="ds-label animate-reveal">Nossos Serviços</span>
+                    <h1 class="text-5xl md:text-7xl font-semibold tracking-tight text-slate-900 mt-4 animate-reveal delay-100">Soluções completas para cada sorriso.</h1>
+                    <p class="text-slate-500 text-lg mt-6 animate-reveal delay-200">Utilizamos o que há de mais moderno na odontologia mundial para garantir resultados precisos, indolores e duradouros.</p>
+                </div>
+                <div class="w-full lg:w-1/3 aspect-square rounded-sm overflow-hidden animate-reveal delay-300">
+                    <img src="assets/tech.png" alt="Tecnologia Dental" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid of Services -->
+    <section class="py-24 bg-slate-50">
+        <div class="max-w-[1600px] mx-auto px-6 lg:px-[6%]">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1 -->
+                <div class="bento-card scroll-reveal">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:shield-check-linear"></span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-4">Implantes Dentários</h3>
+                        <p class="text-slate-500 leading-relaxed mb-6">A solução definitiva para a perda de dentes. Utilizamos técnica guiada por computador para maior precisão e menor tempo de recuperação.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3 text-sm text-slate-600">
+                                <span class="iconify text-teal-600" data-icon="solar:check-circle-linear"></span>
+                                Implantes de carga imediata
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600">
+                                <span class="iconify text-teal-600" data-icon="solar:check-circle-linear"></span>
+                                Materiais importados premium
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="text-link">Saiba detalhes</button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bento-card scroll-reveal delay-100">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:magic-stick-3-linear"></span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-4">Lentes de Contato</h3>
+                        <p class="text-slate-500 leading-relaxed mb-6">Transformação estética completa com facetas de cerâmica ultra-finas que corrigem cor, forma e alinhamento dos dentes.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3 text-sm text-slate-600">
+                                <span class="iconify text-teal-600" data-icon="solar:check-circle-linear"></span>
+                                Design digital do sorriso
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600">
+                                <span class="iconify text-teal-600" data-icon="solar:check-circle-linear"></span>
+                                Preservação da estrutura dental
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="text-link">Saiba detalhes</button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bento-card scroll-reveal delay-200">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:user-speak-linear"></span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-4">Invisalign®</h3>
+                        <p class="text-slate-500 leading-relaxed mb-6">Alinhadores transparentes que corrigem seu sorriso de forma discreta, sem as restrições e o desconforto dos aparelhos fixos.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3 text-sm text-slate-600">
+                                <span class="iconify text-teal-600" data-icon="solar:check-circle-linear"></span>
+                                Tratamento 50% mais rápido
+                            </li>
+                            <li class="flex items-center gap-3 text-sm text-slate-600">
+                                <span class="iconify text-teal-600" data-icon="solar:check-circle-linear"></span>
+                                Removível e confortável
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="text-link">Saiba detalhes</button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bento-card scroll-reveal">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:star-linear"></span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-4">Clareamento Laser</h3>
+                        <p class="text-slate-500 leading-relaxed mb-6">Dentes vários tons mais brancos em poucas sessões, com protocolos que minimizam a sensibilidade dental.</p>
+                    </div>
+                    <button class="text-link">Saiba detalhes</button>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bento-card scroll-reveal delay-100">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:shield-up-linear"></span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-4">Reabilitação Oral</h3>
+                        <p class="text-slate-500 leading-relaxed mb-6">Tratamentos complexos que devolvem a saúde e estética para bocas com múltiplos problemas dentários.</p>
+                    </div>
+                    <button class="text-link">Saiba detalhes</button>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bento-card scroll-reveal delay-200">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:users-group-two-rounded-linear"></span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-4">Odontopediatria</h3>
+                        <p class="text-slate-500 leading-relaxed mb-6">Cuidado especializado para crianças, criando uma relação positiva com a saúde bucal desde cedo.</p>
+                    </div>
+                    <button class="text-link">Saiba detalhes</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 bg-white">
+        <div class="max-w-[1600px] mx-auto px-6 lg:px-[6%] text-center">
+            <h2 class="text-4xl font-semibold tracking-tight text-slate-900 mb-8">Não encontrou o que procurava?</h2>
+            <p class="text-slate-500 text-lg mb-12 max-w-2xl mx-auto">Nossa equipe está pronta para tirar suas dúvidas e realizar uma avaliação detalhada do seu caso.</p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="contact.html" class="btn-pill">
+                    <span>Fale Conosco</span>
+                    <div class="icon-wrapper">
+                        <span class="iconify" data-icon="solar:chat-line-linear"></span>
+                    </div>
+                </a>
+                <a href="contact.html" class="btn-primary-small">Agendar Avaliação</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-12">
+        <div class="max-w-[1600px] mx-auto px-6 lg:px-[6%] text-center">
+            <p class="text-slate-400 text-[10px] uppercase tracking-widest">© 2026 OdontoVitta. Todos os direitos reservados.</p>
+            <p class="text-slate-400 text-[10px] uppercase tracking-widest mt-2">Webdesigner e desenvolvedor: <span class="text-slate-600 font-semibold italic">Decristony araujo de sousa</span></p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

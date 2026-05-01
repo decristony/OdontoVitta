@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="pt-br">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>OdontoVitta - Componentes</title>
+    <script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="css/style.css" rel="stylesheet"/>
+</head>
+<body class="bg-white text-slate-900 min-h-screen w-full selection:bg-teal-100 selection:text-teal-900 relative overflow-x-hidden antialiased">
+
+    <!-- Nav -->
+    <nav class="fixed top-0 left-0 right-0 z-[100] bg-white/90 backdrop-blur-md border-b border-slate-200 px-6 h-14 flex items-center justify-between">
+        <div class="font-bold text-slate-900 tracking-tight flex items-center gap-2">
+            <span class="iconify text-teal-600 w-6 h-6" data-icon="solar:heart-pulse-bold"></span>
+            WHITE <span class="text-slate-400 font-normal">MEDICAL</span>
+        </div>
+        <div class="hidden md:flex gap-6 text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <a href="index.html" class="hover:text-teal-600 transition-colors">Home</a>
+            <a href="about.html" class="hover:text-teal-600 transition-colors">Sobre</a>
+            <a href="services.html" class="hover:text-teal-600 transition-colors">Serviços</a>
+            <a href="contact.html" class="hover:text-teal-600 transition-colors">Contato</a>
+            <a href="components.html" class="text-teal-600">Componentes</a>
+        </div>
+    </nav>
+
+    <main class="pt-24 pb-20 px-6 lg:px-[6%] max-w-[1600px] mx-auto">
+        <header class="mb-16">
+            <span class="ds-label">Pattern Library</span>
+            <h1 class="text-5xl font-semibold tracking-tight text-slate-900 mb-4">Componentes do Sistema</h1>
+            <p class="text-slate-500 max-w-2xl">Esta página demonstra os componentes visuais adaptados para a OdontoVitta, mantendo a integridade do Design System original.</p>
+        </header>
+
+        <!-- Typography -->
+        <section class="mb-20">
+            <span class="ds-label">01 / Tipografia</span>
+            <div class="grid gap-8 border-t border-slate-100 pt-8">
+                <div>
+                    <p class="text-xs font-mono text-slate-400 mb-2">H1 / Headline</p>
+                    <h1 class="text-5xl lg:text-7xl font-semibold tracking-tight text-slate-900">Seu sorriso em boas mãos.</h1>
+                </div>
+                <div>
+                    <p class="text-xs font-mono text-slate-400 mb-2">H2 / Subheadline</p>
+                    <h2 class="text-4xl lg:text-5xl font-semibold tracking-tight text-slate-900">Tecnologia avançada para sua saúde bucal.</h2>
+                </div>
+                <div>
+                    <p class="text-xs font-mono text-slate-400 mb-2">Body Large</p>
+                    <p class="text-lg text-slate-500 font-light leading-relaxed">Combinamos excelência clínica com um atendimento humanizado para transformar sua experiência no dentista.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="mb-20">
+            <span class="ds-label">02 / Botões</span>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 border-t border-slate-100 pt-8">
+                <div class="flex flex-col gap-4">
+                    <p class="text-xs font-mono text-slate-400">Primary Small</p>
+                    <div>
+                        <button class="btn-primary-small">Agendar Consulta</button>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <p class="text-xs font-mono text-slate-400">Secondary Pill</p>
+                    <div>
+                        <button class="btn-pill">
+                            <span>Conheça a clínica</span>
+                            <div class="icon-wrapper">
+                                <span class="iconify" data-icon="solar:arrow-right-linear"></span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <p class="text-xs font-mono text-slate-400">Large CTA</p>
+                    <div>
+                        <button class="btn-large-cta">
+                            Agende sua avaliação
+                            <div class="icon-circle">
+                                <span class="iconify w-4 h-4" data-icon="solar:arrow-right-linear"></span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <p class="text-xs font-mono text-slate-400">Text Link</p>
+                    <div>
+                        <a href="#" class="text-link">
+                            Ver todos os tratamentos
+                            <span class="iconify" data-icon="solar:arrow-right-linear"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="mb-20">
+            <span class="ds-label">03 / Cards & Containers</span>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 border-t border-slate-100 pt-8">
+                <!-- Bento Card -->
+                <div class="bento-card">
+                    <div>
+                        <div class="icon-box">
+                            <span class="iconify w-6 h-6" data-icon="solar:shield-check-linear"></span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-3">Implantes Dentários</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Recupere a funcionalidade e estética do seu sorriso com tecnologia de ponta e materiais de alta biocompatibilidade.</p>
+                    </div>
+                    <div class="mt-8 border-t border-slate-100 pt-4 flex justify-between items-center">
+                        <span class="text-[10px] font-mono text-slate-400 uppercase tracking-widest">Tratamento Premium</span>
+                        <span class="iconify text-teal-600" data-icon="solar:add-circle-linear"></span>
+                    </div>
+                </div>
+
+                <!-- Review Card -->
+                <div class="review-card">
+                    <div class="flex gap-1 text-yellow-400 mb-4">
+                        <span class="iconify" data-icon="solar:star-bold"></span>
+                        <span class="iconify" data-icon="solar:star-bold"></span>
+                        <span class="iconify" data-icon="solar:star-bold"></span>
+                        <span class="iconify" data-icon="solar:star-bold"></span>
+                        <span class="iconify" data-icon="solar:star-bold"></span>
+                    </div>
+                    <p class="text-slate-600 mb-6">"Atendimento impecável e instalações extremamente modernas. Me senti seguro do início ao fim do tratamento."</p>
+                    <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-slate-200"></div>
+                        <div>
+                            <p class="text-sm font-semibold text-slate-900">Ricardo Oliveira</p>
+                            <p class="text-[10px] text-slate-400 uppercase tracking-wider">Paciente de Ortodontia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Card -->
+                <div class="stats-card group">
+                    <div class="text-5xl font-semibold text-slate-900 mb-2 group-hover:text-teal-600 transition-colors">15k+</div>
+                    <div class="stats-bar"></div>
+                    <p class="text-sm text-slate-500">Sorrisos transformados através de nossa metodologia exclusiva.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms -->
+        <section class="mb-20">
+            <span class="ds-label">04 / Formulários</span>
+            <div class="max-w-md border-t border-slate-100 pt-8">
+                <div class="space-y-6">
+                    <div>
+                        <label class="form-label">Nome Completo</label>
+                        <input type="text" class="form-input" placeholder="Ex: João Silva">
+                    </div>
+                    <div>
+                        <label class="form-label">Tipo de Tratamento</label>
+                        <select class="form-input">
+                            <option>Selecione uma opção</option>
+                            <option>Implantes</option>
+                            <option>Ortodontia</option>
+                            <option>Estética</option>
+                        </select>
+                    </div>
+                    <button class="btn-primary-small w-full justify-center">Enviar Mensagem</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-12 bg-slate-50 border-t border-slate-200 text-center">
+        <p class="text-slate-400 text-xs font-mono uppercase tracking-widest">OdontoVitta • Premium Dental Care</p>
+        <p class="text-slate-400 text-[10px] uppercase tracking-widest mt-2">Webdesigner e desenvolvedor: <span class="text-slate-600 font-semibold italic">Decristony araujo de sousa</span></p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
